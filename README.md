@@ -1,6 +1,13 @@
-# Awesome-Global-Network-Monitoring
+![Awesome Global Network Monitoring](assets/banner.svg)
 
-## Top Global Network Monitoring Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=fortthe-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🌐 Awesome-Global-Network-Monitoring
+
+## 🧭 Top Global Network Monitoring Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Flow Analysis, Synthetic Testing & Self-Hosted Network Observability*  
@@ -20,57 +27,111 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
-- **[Datadog](https://www.datadoghq.com/)**  
-  **Cloud-native network monitoring with NPM, NDM, and NetFlow**—Network Performance Monitoring from **$5/host/month** (annual), Network Device Monitoring from **$8.75/device/month**, NetFlow Monitoring from **$11.25/infra host/month**. **Strengths**: 850+ integrations, unified with APM and infrastructure metrics, drill-down to individual connections. **Best for**: cloud-native teams wanting network visibility within a unified observability platform—accepting per-host and per-device pricing that scales with estate size.
+The global network monitoring market is estimated at **$3.4 billion to $4.78 billion in 2026** (growing at ~8.5%–10.1% CAGR), driven by hybrid-cloud adoption, 5G/IoT expansion, and AI-assisted observability. The sector is **moderately concentrated** at the top—where legacy and hyperscale vendors (Cisco, NETSCOUT, SolarWinds, Broadcom) hold major enterprise share—while **fragmented** across cloud-native observability, synthetic probing, and specialized NDR challengers.
 
-- **[Kentik](https://www.kentik.com/)**  
-  **Network intelligence platform with flow analysis, synthetic monitoring, and DDoS protection**—Pro/Premier editions from **$2,000/month billed annually** ($24,000/year). **Retention**: 120 days traffic visibility, 45 days forensic data. **Modules**: Kentik Core (traffic analysis), NMS (interface statistics), Synthetics (performance), Cloud (hybrid visibility), Protect (DDoS). **Best for**: network teams wanting flow analysis with synthetic monitoring and cloud visibility in one platform—accepting annual contracts and no monthly option.
+## ☁️ SaaS/Hosted Platforms
 
-- **[ThousandEyes (Cisco)](https://www.thousandeyes.com/)**  
-  **Global synthetic monitoring and network intelligence**—agents deployed across Cloud, Enterprise, and Device categories. **Traffic Insights**: correlates synthetic and traffic data for root cause at enterprise locations. **Pricing**: annual subscription based on test units and FPS (flows per second). **Best for**: enterprises needing global synthetic monitoring with traffic visibility at enterprise locations—accepting unit-based pricing that requires modeling test cadence and region mix.
+| Product | Description & Best For | Starting Pricing | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Network-Monitoring&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Network-Monitoring&type=date&legend=top-left)
 
-- **[Catchpoint](https://www.catchpoint.com/)**  
-  **Synthetic monitoring and digital experience observability**—global probe network for enterprise reporting. **Best for**: organizations needing global synthetic monitoring with enterprise-grade reporting.
+## 💖 Support
 
-- **[Cloudflare Radar](https://radar.cloudflare.com/)**  
-  **Public internet traffic insights and trends**—free access to global internet traffic patterns, attack data, and routing anomalies based on Cloudflare's network. **Best for**: researchers and network analysts wanting free visibility into global internet trends—not a per-site monitoring tool.
+Thank you for exploring **Awesome-Global-Network-Monitoring**! If you found this list helpful, please consider:
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your network and team
+- ☕ **Buying a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
-- **[ExtraHop](https://www.extrahop.com/)**  
-  **Network detection and response with packet-level forensics**—packet sensors capture, store, and analyze metric data. **Data depths**: metrics, records (structured transaction metadata), and packets (raw data). **Smart Sensor**: browser-based interface with top-down and bottom-up investigation workflows. **Best for**: security and network teams needing packet-level forensics with deep transaction metadata—not flow-record analysis.
+--- | :## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Network-Monitoring&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Network-Monitoring&type=date&legend=top-left)
 
-- **[NetScout](https://www.netscout.com/)**  
-  **Adaptive Service Intelligence (ASI) with Smart Data from deep packet inspection**—four-layer data pyramid: Packets, Sessions, Conversations, Smart Data. **Real-time processing**: data processed at instrumentation layer; only key metrics passed to server layer. **Best for**: large enterprises and federal agencies needing packet-derived Smart Data for performance and security.
+## 💖 Support
 
-- **[SolarWinds NPM](https://www.solarwinds.com/network-performance-monitor)**  
-  **SNMP-based network monitoring with topology mapping**—real-time views, dashboards, auto-updating topology maps, and automated discovery. **Best for**: organizations wanting SNMP-based device monitoring with topology mapping—accepting that flow analysis and packet forensics are separate modules.
+Thank you for exploring **Awesome-Global-Network-Monitoring**! If you found this list helpful, please consider:
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your network and team
+- ☕ **Buying a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
-- **[LogicMonitor](https://www.logicmonitor.com/)**  
-  **Hybrid observability with automated discovery and AIOps**—flow protocols: SNMP, jFlow, NetFlow, sFlow, WMI, NBAR2, IPFIX. **Features**: auto-generated topology mapping, dynamic thresholds, root cause analysis, anomaly detection, forecasting. **Best for**: hybrid infrastructure teams wanting automated discovery and AIOps-driven network monitoring.
+--- | :## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Network-Monitoring&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Network-Monitoring&type=date&legend=top-left)
 
-- **[Auvik](https://www.auvik.com/)**  
-  **Cloud-based network management with per-device pricing**—two tiers: Basic and Core (adds flow monitoring, ML-powered application visibility, centralized syslog). **Device categories**: network devices (priced highest), infrastructure devices, edge devices. **Example**: small business Core tier with 5 network devices + 5 servers + 100 workstations = **~$315/month**. **Best for**: MSPs and IT teams wanting per-device network monitoring with automatic server/endpoint inclusion.
+## 💖 Support
 
-## Open-Source GitHub Projects
+Thank you for exploring **Awesome-Global-Network-Monitoring**! If you found this list helpful, please consider:
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your network and team
+- ☕ **Buying a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
-- **[Akvorado](https://github.com/akvorado/akvorado)**  
-  **Open-source NetFlow/IPFIX/sFlow collector, enricher, and visualizer**—receives flow data from routers, enriches with **ASN and geolocation lookups**, stores in **ClickHouse**, and presents a **Sankey diagram web UI** showing traffic by source ASN, destination ASN, IP version, port, and more. **Deployment**: Docker Compose quickstart handles ClickHouse, Kafka, and Akvorado service; runs on SOHO-scale hardware. **Prerequisites**: SNMP enabled on router (for interface names), NetFlow v9/IPFIX export configured. **Best for**: network engineers wanting self-hosted flow analysis with real-time visualization—accepting ClickHouse operational ownership.
+--- | :## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Network-Monitoring&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Network-Monitoring&type=date&legend=top-left)
 
-- **[GoFlow2](https://github.com/netsampler/goflow2)**  
-  **NetFlow/IPFIX/sFlow collector in Go**—gathers network information from flow protocols and serializes in a common format. **Protocols**: NetFlow v5, IPFIX/NetFlow v9, sFlow v5. **Modularity**: decoder converts payload into structure; out-of-box protobuf and raw producers. **Critical limitation**: **storage, transport, enrichment, graphing, and alerting are not provided**—you build the pipeline. **Best for**: teams needing a high-performance flow collector as the foundation for custom analytics pipelines—accepting that aggregation and visualization must be built separately.
+## 💖 Support
+
+Thank you for exploring **Awesome-Global-Network-Monitoring**! If you found this list helpful, please consider:
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your network and team
+- ☕ **Buying a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+--- | :## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Network-Monitoring&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Network-Monitoring&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Global-Network-Monitoring**! If you found this list helpful, please consider:
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your network and team
+- ☕ **Buying a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+--- |
+| **[Cloudflare Radar](https://radar.cloudflare.com/)** | Public internet traffic insights, attack data, and routing anomalies. Best for researchers and network analysts wanting free visibility into global internet trends. | **$0/mo** (public web dashboard & API are free) | **Free forever** for public Radar dashboard/API; related Security Center scans cap at last 50 scans, 30-day window, 5,000 entities | **~$100B–$115B+ market cap** (~$2.73B TTM revenue) |
+| **[Datadog](https://www.datadoghq.com/)** | Cloud-native network monitoring (NPM, NDM, NetFlow) unified with APM. Best for cloud-native teams wanting network visibility in one observability platform. | **$5/host/mo** (Cloud Network Monitoring, annual) on top of **$15/host/mo** (Infra Pro); NDM from **$8.75/device/mo** | **14-day free trial** with restricted scale and retention; no perpetual free tier for production hosts | **~$4.28B TTM revenue** (NASDAQ: DDOG) |
+| **[SolarWinds NPM](https://www.solarwinds.com/network-performance-monitor)** | SNMP-based network monitoring with auto-updating topology maps and discovery. Best for organizations wanting SNMP device monitoring with topology mapping. | **~$8/node/mo** (Observability Self-Hosted, billed annually); legacy standalone NPM from **$2,829** | **30-day free trial** with full access to core NPM dashboards, alerting, and NetPath/PerfStack (no credit card required) | **~$4.4B valuation** (taken private 2025; $796.9M annual revenue) |
+| **[NetScout](https://www.netscout.com/)** | Adaptive Service Intelligence (ASI) with Smart Data from deep packet inspection. Best for large enterprises and federal agencies needing packet-derived Smart Data. | **$30,000–$80,000** entry hardware (Arbor Edge Defense); **$100,000–$500,000+** for Sightline/TMS + 15–20%/yr support | **No self-serve free trial**; free developer/API sandbox with capped monthly requests; enterprise PoCs via sales | **~$2.8B–$2.9B market cap** ($850M–$890M annual revenue) |
+| **[LogicMonitor](https://www.logicmonitor.com/)** | Hybrid observability with automated discovery, flow protocols, and AIOps. Best for hybrid infrastructure teams wanting automated discovery and AIOps. | **$16/Hybrid Unit/mo** (Essentials), **$27/HU/mo** (Advanced), **$53/HU/mo** (Signature + Edwin AI) | **15-day free trial** with sandbox environment (typically up to 10% of standard capacity configuration) | **~$2.4B valuation** (private, Vista Equity-backed) |
+| **[ThousandEyes (Cisco)](https://www.thousandeyes.com/)** | Global synthetic monitoring and network intelligence across Cloud, Enterprise, and Endpoint agents. Best for enterprises needing global synthetic monitoring. | **~$0.82/unit/mo** (public list reference, billed annually) based on pooled ThousandEyes Units | **15-day free trial** with pre-provisioned Cloud Agents, Enterprise Agents, and ~25 Endpoint Agent licenses | **$1B acquisition valuation** (~$100M ARR at acquisition; Cisco subsidiary) |
+| **[ExtraHop](https://www.extrahop.com/)** | Network detection and response (NDR) with packet-level forensics. Best for security and network teams needing packet-level forensics and transaction metadata. | **Tiered by throughput** (1 Gbps, 5 Gbps, 10 Gbps cloud/SaaS sensors); enterprise quotes (~35% median discount) | **30-day PoC trial** (sales-assisted) capped by designated subnet, virtual/cloud sensor capacity, and Gbps throughput | **$900M acquisition valuation** ($300M+ bookings) |
+| **[Kentik](https://www.kentik.com/)** | Network intelligence platform with flow analysis, synthetic monitoring, and DDoS protection. Best for network teams wanting flow + synthetic + cloud visibility. | **$2,000/mo** billed annually ($24,000/yr) for Kentik Pro | **30-day free trial**; Pro tier caps at ~1,000 FPS, ~50 users, and 50 API queries/hr | **~$521M est. valuation** (~$46M–$50M+ est. ARR) |
+| **[Catchpoint](https://www.catchpoint.com/)** | Synthetic monitoring and digital experience observability with global probe network. Best for organizations needing global synthetic monitoring with enterprise reporting. | **$40,000–$75,000+/yr** (10–25 nodes); WebPageTest Pro from **$180/yr** | **No public enterprise trial** (sales-led PoC); WebPageTest offers free tier with restricted monthly test runs | **>$250M acquisition valuation** (~$25M–$30M est. ARR; acquired by LogicMonitor) |
+| **[Auvik](https://www.auvik.com/)** | Cloud-based network management with per-device pricing and automated discovery. Best for MSPs and IT teams wanting per-device monitoring. | **~$25–$50/device/mo** (estimated, Essentials vs. Performance); ~$315/mo small business Core example | **14-day free trial** with full core feature access (no credit card required; limits on some data exports/secondary modules) | **~$250M valuation** (~$144M est. revenue) |
+
+## 🛠️ Open-Source GitHub Projects
+
+- **[Netdata](https://github.com/netdata/netdata)** <a href="https://github.com/netdata/netdata/stargazers"><img src="https://img.shields.io/github/stars/netdata/netdata?style=social&color=white" alt="GitHub stars"/></a>  
+  **Real-time, per-second infrastructure and network monitoring**—zero-configuration collector with eBPF kernel-level visibility, network interface/socket metrics, and anomaly detection. **Best for**: DevOps and SRE teams wanting instant, high-resolution local and distributed observability.
+
+- **[ntopng](https://github.com/ntop/ntopng)** <a href="https://github.com/ntop/ntopng/stargazers"><img src="https://img.shields.io/github/stars/ntop/ntopng?style=social&color=white" alt="GitHub stars"/></a>  
+  **AI-powered network monitoring with flow collection and deep packet inspection**—traffic analysis, NetFlow/sFlow/IPFIX collection into ClickHouse, nDPI protocol detection (**450+ protocols**), and an on-prem AI analyst. **Best for**: teams wanting flow collection + DPI + on-prem AI analysis in one self-hosted tool.
+
+- **[Trippy](https://github.com/fujiapple852/trippy)** <a href="https://github.com/fujiapple852/trippy/stargazers"><img src="https://img.shields.io/github/stars/fujiapple852/trippy?style=social&color=white" alt="GitHub stars"/></a>  
+  **Network diagnostic tool combining traceroute and ping in Rust**—supports ICMP, UDP, TCP, IPv4/IPv6, ASN/GeoIP lookup, and a rich terminal UI for real-time path and latency analysis. **Best for**: network engineers needing fast, interactive path diagnostics.
+
+- **[Prometheus Blackbox Exporter](https://github.com/prometheus/blackbox_exporter)** <a href="https://github.com/prometheus/blackbox_exporter/stargazers"><img src="https://img.shields.io/github/stars/prometheus/blackbox_exporter?style=social&color=white" alt="GitHub stars"/></a>  
+  **Synthetic probing exporter for Prometheus**—probes endpoints over HTTP, HTTPS, DNS, TCP, ICMP, and gRPC to measure availability, latency, and TLS expiry. **Best for**: Kubernetes and Prometheus stacks needing lightweight synthetic endpoint probing.
+
+- **[LibreNMS](https://github.com/librenms/librenms)** <a href="https://github.com/librenms/librenms/stargazers"><img src="https://img.shields.io/github/stars/librenms/librenms?style=social&color=white" alt="GitHub stars"/></a>  
+  **Auto-discovering PHP/MySQL/SNMP-based network monitoring system**—supports a wide range of network hardware, alerting, traffic billing, and API access. **Best for**: ISPs and enterprise IT teams wanting a full-featured, self-hosted SNMP NMS.
+
+- **[MTR](https://github.com/traviscross/mtr)** <a href="https://github.com/traviscross/mtr/stargazers"><img src="https://img.shields.io/github/stars/traviscross/mtr?style=social&color=white" alt="GitHub stars"/></a>  
+  **Classic network diagnostic tool combining `traceroute` and `ping`**—continuously probes each hop along a network path to pinpoint packet loss and latency spikes. **Best for**: quick CLI-based path troubleshooting across Linux/macOS/Windows.
+
+- **[Akvorado](https://github.com/akvorado/akvorado)** <a href="https://github.com/akvorado/akvorado/stargazers"><img src="https://img.shields.io/github/stars/akvorado/akvorado?style=social&color=white" alt="GitHub stars"/></a>  
+  **Open-source NetFlow/IPFIX/sFlow collector, enricher, and visualizer**—receives flow data from routers, enriches with **ASN and geolocation lookups**, stores in **ClickHouse**, and presents a **Sankey diagram web UI**. **Best for**: network engineers wanting self-hosted flow analysis with real-time visualization.
+
+- **[GoFlow2](https://github.com/netsampler/goflow2)** <a href="https://github.com/netsampler/goflow2/stargazers"><img src="https://img.shields.io/github/stars/netsampler/goflow2?style=social&color=white" alt="GitHub stars"/></a>  
+  **NetFlow/IPFIX/sFlow collector in Go**—gathers network information from flow protocols (NetFlow v5/v9, IPFIX, sFlow v5) and serializes in protobuf/JSON. **Best for**: teams needing a high-performance flow collector foundation for custom analytics pipelines.
+
+- **[vFlow](https://github.com/verizon/vflow)** <a href="https://github.com/verizon/vflow/stargazers"><img src="https://img.shields.io/github/stars/verizon/vflow?style=social&color=white" alt="GitHub stars"/></a>  
+  **High-performance, scalable IPFIX/sFlow/NetFlow collector in Go**—outputs to Kafka, NSQ, or NATS for downstream processing. **Best for**: teams wanting a scalable collector with message queue output.
 
 - **[network-pinger](https://pypi.org/project/network-pinger/)**  
-  **Asynchronous network monitoring with Rich-based terminal interface**—real-time latency, packet loss, jitter, and p95 metrics. **Smart alerts**: adaptive thresholds that learn normal behavior, automatic problem classification (ISP/local/DNS/MTU), recurring incident detection. **Route analysis**: route change detection, automatic traceroute snapshots on problems. **Prometheus integration**; Docker/Kubernetes Helm chart ready. **Best for**: sysadmins and DevOps engineers wanting real-time connection monitoring with automatic diagnostics and Prometheus export.
-
-- **[ntopng](https://github.com/ntop/ntopng)**  
-  **AI-powered network monitoring with flow collection and deep packet inspection**—traffic analysis, NetFlow collection, nDPI protocol detection (**450+ protocols**), and an on-prem AI analyst. **Flow collection**: NetFlow, sFlow, IPFIX into ClickHouse for historical charts. **Community edition**: free and open source with real-time visibility, L7 detection, and alerts. **Best for**: teams wanting flow collection + DPI + on-prem AI analysis in one self-hosted tool.
-
-### Additional Strong Open-Source Options
-
-- **vFlow** — High-performance, scalable IPFIX/sFlow/NetFlow collector in Go—outputs to Kafka, NSQ, or NATS. **Best for**: teams wanting a scalable collector with message queue output for downstream processing.
-- **nProbe** — NetFlow/sFlow/IPFIX collector and probe—forwards flows to ntopng or other collectors. **Best for**: high-speed flow collection with PF_RING acceleration.
-- **n2disk** — Packet capture to disk at high speeds—pulls exact packets for forensic analysis. **Best for**: packet-level forensics alongside flow analysis.
+  **Asynchronous network monitoring with Rich-based terminal interface**—real-time latency, packet loss, jitter, and p95 metrics with adaptive thresholds and Prometheus export. **Best for**: sysadmins and DevOps engineers wanting real-time connection monitoring with automatic diagnostics.
 
 **Frameworks for building custom systems**: For **flow analysis with real-time Sankey visualization**, **Akvorado** provides NetFlow/IPFIX/sFlow collection, ASN/GeoIP enrichment, ClickHouse storage, and web UI. For **a high-performance collector foundation**, **GoFlow2** handles NetFlow v5/v9, IPFIX, and sFlow—leaving storage and graphing to you. For **real-time connection monitoring with automatic diagnostics**, **network-pinger** offers adaptive thresholds, problem classification, and Prometheus integration. For **flow collection plus deep packet inspection with on-prem AI**, **ntopng** combines nDPI protocol detection, ClickHouse flow storage, and an AI analyst. **No open-source project matches ThousandEyes' global probe network** or **Catchpoint's enterprise synthetic monitoring**—those require commercial agent infrastructure.
 
@@ -92,6 +153,17 @@ Star the repo if you find it useful!
 - **Kentik requires annual contracts**: The $2,000/month Pro edition is **billed annually** ($24,000/year)—no monthly option. Retention is **120 days traffic visibility and 45 days forensic data**.
 - **Datadog NPM costs scale with hosts and devices**: Network Performance starts at **$5/host/month** (annual), Network Device Monitoring at **$8.75/device/month**, and NetFlow at **$11.25/infra host/month**. Model total cost against your estate size.
 - **Auvik and LogicMonitor use device-based pricing that rewards scale**: Auvik's per-device pricing decreases with volume (small business ~$315/month; mid-size ~$1,250/month). LogicMonitor's Hybrid Unit bundles on-prem, cloud IaaS, PaaS, and wireless APs—seven cloud PaaS or five APs count as one unit.
+
+## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Network-Monitoring&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Network-Monitoring&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Global-Network-Monitoring**! If you found this list helpful, please consider:
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your network and team
+- ☕ **Buying a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
