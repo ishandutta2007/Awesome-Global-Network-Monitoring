@@ -1,6 +1,6 @@
 # Awesome-Global-Network-Monitoring
 
-# Top Global Network Monitoring Ecosystem
+## Top Global Network Monitoring Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Flow Analysis, Synthetic Testing & Self-Hosted Network Observability*  
