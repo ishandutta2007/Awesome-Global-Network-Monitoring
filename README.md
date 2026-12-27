@@ -103,31 +103,31 @@ Thank you for exploring **Awesome-Global-Network-Monitoring**! If you found this
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Netdata](https://github.com/netdata/netdata)** <a href="https://github.com/netdata/netdata/stargazers"><img src="https://img.shields.io/github/stars/netdata/netdata?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Netdata](https://github.com/netdata/netdata)** <a href="https://github.com/netdata/netdata/stargazers"><img src="https://img.shields.io/github/stars/netdata/netdata?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Real-time, per-second infrastructure and network monitoring**—zero-configuration collector with eBPF kernel-level visibility, network interface/socket metrics, and anomaly detection. **Best for**: DevOps and SRE teams wanting instant, high-resolution local and distributed observability.
 
-- **[ntopng](https://github.com/ntop/ntopng)** <a href="https://github.com/ntop/ntopng/stargazers"><img src="https://img.shields.io/github/stars/ntop/ntopng?style=social&color=white" alt="GitHub stars"/></a>  
+- **[ntopng](https://github.com/ntop/ntopng)** <a href="https://github.com/ntop/ntopng/stargazers"><img src="https://img.shields.io/github/stars/ntop/ntopng?style=social&color=white" alt="GitHub_Stars"/></a>  
   **AI-powered network monitoring with flow collection and deep packet inspection**—traffic analysis, NetFlow/sFlow/IPFIX collection into ClickHouse, nDPI protocol detection (**450+ protocols**), and an on-prem AI analyst. **Best for**: teams wanting flow collection + DPI + on-prem AI analysis in one self-hosted tool.
 
-- **[Trippy](https://github.com/fujiapple852/trippy)** <a href="https://github.com/fujiapple852/trippy/stargazers"><img src="https://img.shields.io/github/stars/fujiapple852/trippy?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Trippy](https://github.com/fujiapple852/trippy)** <a href="https://github.com/fujiapple852/trippy/stargazers"><img src="https://img.shields.io/github/stars/fujiapple852/trippy?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Network diagnostic tool combining traceroute and ping in Rust**—supports ICMP, UDP, TCP, IPv4/IPv6, ASN/GeoIP lookup, and a rich terminal UI for real-time path and latency analysis. **Best for**: network engineers needing fast, interactive path diagnostics.
 
-- **[Prometheus Blackbox Exporter](https://github.com/prometheus/blackbox_exporter)** <a href="https://github.com/prometheus/blackbox_exporter/stargazers"><img src="https://img.shields.io/github/stars/prometheus/blackbox_exporter?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Prometheus Blackbox Exporter](https://github.com/prometheus/blackbox_exporter)** <a href="https://github.com/prometheus/blackbox_exporter/stargazers"><img src="https://img.shields.io/github/stars/prometheus/blackbox_exporter?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Synthetic probing exporter for Prometheus**—probes endpoints over HTTP, HTTPS, DNS, TCP, ICMP, and gRPC to measure availability, latency, and TLS expiry. **Best for**: Kubernetes and Prometheus stacks needing lightweight synthetic endpoint probing.
 
-- **[LibreNMS](https://github.com/librenms/librenms)** <a href="https://github.com/librenms/librenms/stargazers"><img src="https://img.shields.io/github/stars/librenms/librenms?style=social&color=white" alt="GitHub stars"/></a>  
+- **[LibreNMS](https://github.com/librenms/librenms)** <a href="https://github.com/librenms/librenms/stargazers"><img src="https://img.shields.io/github/stars/librenms/librenms?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Auto-discovering PHP/MySQL/SNMP-based network monitoring system**—supports a wide range of network hardware, alerting, traffic billing, and API access. **Best for**: ISPs and enterprise IT teams wanting a full-featured, self-hosted SNMP NMS.
 
-- **[MTR](https://github.com/traviscross/mtr)** <a href="https://github.com/traviscross/mtr/stargazers"><img src="https://img.shields.io/github/stars/traviscross/mtr?style=social&color=white" alt="GitHub stars"/></a>  
+- **[MTR](https://github.com/traviscross/mtr)** <a href="https://github.com/traviscross/mtr/stargazers"><img src="https://img.shields.io/github/stars/traviscross/mtr?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Classic network diagnostic tool combining `traceroute` and `ping`**—continuously probes each hop along a network path to pinpoint packet loss and latency spikes. **Best for**: quick CLI-based path troubleshooting across Linux/macOS/Windows.
 
-- **[Akvorado](https://github.com/akvorado/akvorado)** <a href="https://github.com/akvorado/akvorado/stargazers"><img src="https://img.shields.io/github/stars/akvorado/akvorado?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Akvorado](https://github.com/akvorado/akvorado)** <a href="https://github.com/akvorado/akvorado/stargazers"><img src="https://img.shields.io/github/stars/akvorado/akvorado?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Open-source NetFlow/IPFIX/sFlow collector, enricher, and visualizer**—receives flow data from routers, enriches with **ASN and geolocation lookups**, stores in **ClickHouse**, and presents a **Sankey diagram web UI**. **Best for**: network engineers wanting self-hosted flow analysis with real-time visualization.
 
-- **[GoFlow2](https://github.com/netsampler/goflow2)** <a href="https://github.com/netsampler/goflow2/stargazers"><img src="https://img.shields.io/github/stars/netsampler/goflow2?style=social&color=white" alt="GitHub stars"/></a>  
+- **[GoFlow2](https://github.com/netsampler/goflow2)** <a href="https://github.com/netsampler/goflow2/stargazers"><img src="https://img.shields.io/github/stars/netsampler/goflow2?style=social&color=white" alt="GitHub_Stars"/></a>  
   **NetFlow/IPFIX/sFlow collector in Go**—gathers network information from flow protocols (NetFlow v5/v9, IPFIX, sFlow v5) and serializes in protobuf/JSON. **Best for**: teams needing a high-performance flow collector foundation for custom analytics pipelines.
 
-- **[vFlow](https://github.com/verizon/vflow)** <a href="https://github.com/verizon/vflow/stargazers"><img src="https://img.shields.io/github/stars/verizon/vflow?style=social&color=white" alt="GitHub stars"/></a>  
+- **[vFlow](https://github.com/verizon/vflow)** <a href="https://github.com/verizon/vflow/stargazers"><img src="https://img.shields.io/github/stars/verizon/vflow?style=social&color=white" alt="GitHub_Stars"/></a>  
   **High-performance, scalable IPFIX/sFlow/NetFlow collector in Go**—outputs to Kafka, NSQ, or NATS for downstream processing. **Best for**: teams wanting a scalable collector with message queue output.
 
 - **[network-pinger](https://pypi.org/project/network-pinger/)**  
